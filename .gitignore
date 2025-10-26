@@ -2,3 +2,8 @@ node_modules/
 emails.txt
 .DS_Store
 *.log
+.env
+data/
+*.swp
+*.swo
+*~

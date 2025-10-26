@@ -3,7 +3,7 @@ const fs = require('fs').promises;
 const path = require('path');
 
 const app = express();
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
 const EMAILS_FILE = path.join(__dirname, 'emails.txt');
 
 // Middleware
